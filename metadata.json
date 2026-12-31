@@ -1,0 +1,6 @@
+{
+  "name": "NEXORA Launcher",
+  "description": "Your World. Through Glass. Native Android Liquid Glass Home Launcher optimized for Android 10+.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

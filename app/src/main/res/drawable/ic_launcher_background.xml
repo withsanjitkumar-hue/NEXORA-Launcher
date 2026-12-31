@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path android:pathData="M0,0h108v108h-108z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="108"
+                android:endY="108"
+                android:startX="0"
+                android:startY="0"
+                android:type="linear">
+                <item android:color="#FF050E14" android:offset="0" />
+                <item android:color="#FF0A2E2B" android:offset="0.52" />
+                <item android:color="#FF11213A" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Soft emerald ambient glow circle -->
+    <path android:pathData="M54,18c24,0 44,18 44,40s-20,40 -44,40S10,80 10,58S30,18 54,18z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:centerX="54"
+                android:centerY="68"
+                android:gradientRadius="46"
+                android:type="radial">
+                <item android:color="#5534F5B4" android:offset="0" />
+                <item android:color="#2238BDF8" android:offset="0.55" />
+                <item android:color="#00050E14" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+</vector>
